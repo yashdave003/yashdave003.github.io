@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Garlic Fries: the Seagull takes these instead of your star, once">
-  <!-- Red-striped ballpark paper boat with golden fries and a garlic fleck. -->
-  <path d="M35 100 L85 100 L72 45 L48 45 Z" fill="#f4ead8" stroke="#2b2015" stroke-width="6" stroke-linejoin="round"/>
-  <g stroke="#b23a2e" stroke-width="7" stroke-linecap="round">
-    <line x1="51" y1="52" x2="42" y2="96"/>
-    <line x1="60" y1="50" x2="58" y2="98"/>
-    <line x1="69" y1="52" x2="78" y2="96"/>
-  </g>
-  <g stroke="#2b2015" stroke-width="3" stroke-linejoin="round">
-    <rect x="41" y="14" width="10" height="42" rx="4" fill="#f2b632" transform="rotate(-10 46 35)"/>
-    <rect x="55" y="6" width="10" height="46" rx="4" fill="#f2b632"/>
-    <rect x="68" y="14" width="10" height="42" rx="4" fill="#f2b632" transform="rotate(10 73 35)"/>
-  </g>
-  <ellipse cx="60" cy="94" rx="8" ry="6" fill="#f4ead8" stroke="#2b2015" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Renter's Insurance: the next card, Landlord job or wheel hit costs up to 10c less">
+  <!-- A teal shield (the cover) over a small cream house with a brick-red
+       roof (the rented flat), and a gold coin badge: what you pay is cut.
+       Same ink, stroke and palette as the other item sprites (peptides'
+       teal, subpoena's brick red, the coin's amber). -->
+  <path d="M60 8 L98 22 V54 Q98 88 60 108 Q22 88 22 54 V22 Z" fill="#2f8f7f" stroke="#2b2015" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M60 18 L88 28 V54 Q88 81 60 97 Z" fill="#26766a"/>
+  <path d="M36 58 L60 36 L84 58" fill="#b23a2e" stroke="#2b2015" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M42 56 V80 H78 V56" fill="#f4ead8" stroke="#2b2015" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="54" y="64" width="12" height="16" fill="#2b2015"/>
+  <circle cx="92" cy="92" r="17" fill="#efa027" stroke="#2b2015" stroke-width="5"/>
+  <circle cx="92" cy="92" r="8.5" fill="none" stroke="#fff3c4" stroke-width="3.5"/>
 </svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Dropped star">
+  <!-- An earthquake's dropped star (2026-11-28; redrawn the same night): the
+       claimable star (star.svg) split down a jagged crack into two halves that
+       lean apart, so the map shows the gap even at the wide shot. Each half
+       keeps an ink edge along the crack; one eye each. -->
+  <defs>
+    <path id="s" d="M 60 16 L 72.3 45 L 103.7 47.8 L 80 68.5 L 87 99.2 L 60 83 L 33 99.2 L 40 68.5 L 16.3 47.8 L 47.7 45 Z"/>
+    <clipPath id="l"><path d="M 61 0 L 56 38 L 65 51 L 55 65 L 62 79 L 60 120 L 0 120 L 0 0 Z"/></clipPath>
+    <clipPath id="li"><path d="M 57 0 L 52 38 L 61 51 L 51 65 L 58 79 L 56 120 L 0 120 L 0 0 Z"/></clipPath>
+    <clipPath id="r"><path d="M 61 0 L 56 38 L 65 51 L 55 65 L 62 79 L 60 120 L 120 120 L 120 0 Z"/></clipPath>
+    <clipPath id="ri"><path d="M 65 0 L 60 38 L 69 51 L 59 65 L 66 79 L 64 120 L 120 120 L 120 0 Z"/></clipPath>
+  </defs>
+  <g transform="translate(-2 0) rotate(-4 60 96)">
+    <use href="#s" clip-path="url(#l)" fill="#2b2015" stroke="#2b2015" stroke-width="18" stroke-linejoin="round"/>
+    <use href="#s" clip-path="url(#li)" fill="#F2D35A" stroke="#F2D35A" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="48" cy="57" r="4.2" fill="#2b2015"/>
+  </g>
+  <g transform="translate(2 0) rotate(4 60 96)">
+    <use href="#s" clip-path="url(#r)" fill="#2b2015" stroke="#2b2015" stroke-width="18" stroke-linejoin="round"/>
+    <use href="#s" clip-path="url(#ri)" fill="#F2D35A" stroke="#F2D35A" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="72" cy="57" r="4.2" fill="#2b2015"/>
+  </g>
+</svg>
