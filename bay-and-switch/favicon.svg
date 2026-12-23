@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Bay & Switch: the junction y of the wordmark (web/src/components/Wordmark.tsx), amber on ink.
+       Barrio BART-y's icon is its open "bay"; this one is a dark tile, so the two tabs never look alike. -->
+  <rect width="64" height="64" rx="14" fill="#2a1a0e"/>
+  <g transform="translate(-41.2 24) scale(.352)">
+    <g fill="none" stroke="#EF9F27" stroke-width="23" stroke-linejoin="round">
+      <path d="M 169.5 -50 V -14 L 208 24.5 V 97"/>
+      <path d="M 246.5 -50 V -14 L 208 24.5"/>
+    </g>
+    <circle cx="208" cy="26" r="8.5" fill="#fff" stroke="#2a1a0e" stroke-width="5"/>
+  </g>
+</svg>
