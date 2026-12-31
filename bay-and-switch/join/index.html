@@ -14,9 +14,28 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="/bay-and-switch/assets/index-YzpM0-Um.js"></script>
+    <!-- The page is held back until its two typefaces have arrived, then faded in, so a full reload
+         never shows a moment of the fallback face (owner, 2026-12-30). It waits 1.2 s at most: on a
+         slow or blocked connection the page shows anyway and the faces swap in when they come. -->
+    <style>
+      html.fonts-wait #root { opacity: 0; }
+      #root { transition: opacity 0.18s ease-out; }
+    </style>
+    <script>
+      (function () {
+        var el = document.documentElement
+        if (!document.fonts || !document.fonts.load) return
+        el.classList.add('fonts-wait')
+        var done = false
+        function show() { if (!done) { done = true; el.classList.remove('fonts-wait') } }
+        var faces = ['900 1em "Playfair Display"', '700 1em "Playfair Display"', '400 1em Lora', '600 1em Lora', '700 1em Lora', 'italic 400 1em Lora']
+        Promise.all(faces.map(function (f) { return document.fonts.load(f) })).then(show, show)
+        setTimeout(show, 1200)
+      })()
+    </script>
+    <script type="module" crossorigin src="/bay-and-switch/assets/index-CNz45u8F.js"></script>
     <link rel="modulepreload" crossorigin href="/bay-and-switch/assets/firebase-C9ZChHxn.js">
-    <link rel="stylesheet" crossorigin href="/bay-and-switch/assets/index-D1Yi4Z3F.css">
+    <link rel="stylesheet" crossorigin href="/bay-and-switch/assets/index-B-UN2An2.css">
   </head>
   <body>
     <div id="root"></div>
