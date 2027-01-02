@@ -2,6 +2,123 @@
  "version": 1,
  "photos": [
   {
+   "id": "0c1071ef4b97",
+   "url": "data/campus/0c1071ef4b97.jpg",
+   "lat": 37.8740639,
+   "lng": -122.26295,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "On the Gateway's roof terrace, looking along its curve"
+  },
+  {
+   "id": "56523270cdb1",
+   "url": "data/campus/56523270cdb1.jpg",
+   "lat": 37.8719944,
+   "lng": -122.2583278,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "The Campanile esplanade's lawn, looking north"
+  },
+  {
+   "id": "84b23fde96c6",
+   "url": "data/campus/84b23fde96c6.jpg",
+   "lat": 37.8733028,
+   "lng": -122.2501444,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "The Big C trail, over the whole campus to the bay"
+  },
+  {
+   "id": "87b3b4c464a5",
+   "url": "data/campus/87b3b4c464a5.jpg",
+   "lat": 37.8740639,
+   "lng": -122.2628444,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "From the Gateway's terrace, over University House and its garden"
+  },
+  {
+   "id": "96d90adfe03e",
+   "url": "data/campus/96d90adfe03e.jpg",
+   "lat": 37.8729028,
+   "lng": -122.2590528,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "Under the skylight of the Gardner stacks' spiral stair"
+  },
+  {
+   "id": "bf4a716896ba",
+   "url": "data/campus/bf4a716896ba.jpg",
+   "lat": 37.8650194,
+   "lng": -122.2586389,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "Telegraph Avenue south of Haste, a kept facade on a building site"
+  },
+  {
+   "id": "c9c1f19a94bd",
+   "url": "data/campus/c9c1f19a94bd.jpg",
+   "lat": 37.8741694,
+   "lng": -122.25325,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "Above Stanley Hall on the hill road, the Campanile ahead"
+  },
+  {
+   "id": "deca984bac3e",
+   "url": "data/campus/deca984bac3e.jpg",
+   "lat": 37.8706944,
+   "lng": -122.2504889,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "Memorial Stadium at night, a game from the upper stands"
+  },
+  {
+   "id": "e5bf23ad9bf9",
+   "url": "data/campus/e5bf23ad9bf9.jpg",
+   "lat": 37.8738028,
+   "lng": -122.2642167,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "From the Gateway's west end, over the Northside rooftops"
+  },
+  {
+   "id": "efa2a0e864d8",
+   "url": "data/campus/efa2a0e864d8.jpg",
+   "lat": 37.8726278,
+   "lng": -122.2606833,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "From Moffitt Library's windows, toward Doe and Memorial Glade"
+  },
+  {
+   "id": "f44747a5aca4",
+   "url": "data/campus/f44747a5aca4.jpg",
+   "lat": 37.8740972,
+   "lng": -122.2633611,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "The Gateway's terrace, toward the red roofs to the north"
+  },
+  {
+   "id": "f5072981b6c2",
+   "url": "data/campus/f5072981b6c2.jpg",
+   "lat": 37.874225,
+   "lng": -122.2635861,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "Inside the Gateway, the College of Computing's new building"
+  },
+  {
+   "id": "f86e45f17aff",
+   "url": "data/campus/f86e45f17aff.jpg",
+   "lat": 37.8745,
+   "lng": -122.2496917,
+   "set": "berkeley",
+   "credit": "Photo: Yash",
+   "caption": "At the Big C on Charter Hill"
+  },
+  {
    "id": "w106590576",
    "url": "data/campus/106590576.jpg",
    "lat": 37.867048,
@@ -66,17 +183,6 @@
    "page": "https://commons.wikimedia.org/wiki/File:Upper_Sproul_Plaza_empty_on_a_Sunday_morning.jpg",
    "caption": "Bancroft Way at Telegraph, looking north up Sproul Plaza",
    "level": "easy"
-  },
-  {
-   "id": "w117709234",
-   "url": "data/campus/117709234.jpg",
-   "lat": 37.873617,
-   "lng": -122.258144,
-   "set": "berkeley",
-   "credit": "Wikimedia Commons · Gabriel Classon ( gabeclasson on Flickr) · CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Marijuana_Day_2022_at_UC_Berkeley_-_52049318046.jpg",
-   "caption": "East end of Memorial Glade, by Evans Hall",
-   "level": "hard"
   },
   {
    "id": "w117709235",
@@ -211,17 +317,6 @@
    "level": "medium"
   },
   {
-   "id": "w130935207",
-   "url": "data/campus/130935207.jpg",
-   "lat": 37.871883,
-   "lng": -122.258562,
-   "set": "berkeley",
-   "credit": "Wikimedia Commons · lamblukas from San Francisco, United States · CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Berkeley_(52812220937).jpg",
-   "caption": "The lawn west of the Campanile, looking east to it",
-   "level": "easy"
-  },
-  {
    "id": "w131190646",
    "url": "data/campus/131190646.jpg",
    "lat": 37.869811,
@@ -251,7 +346,7 @@
    "set": "berkeley",
    "credit": "Wikimedia Commons · mliu92 · CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Cal,_Springer_Circle_-_52784028616.jpg",
-   "caption": "Springer Gateway's drive, looking north-west",
+   "caption": "Springer Gateway's drive, at West Circle",
    "level": "hard"
   },
   {
@@ -279,12 +374,12 @@
   {
    "id": "w134128096",
    "url": "data/campus/134128096.jpg",
-   "lat": 37.871398,
-   "lng": -122.250698,
+   "lat": 37.8712,
+   "lng": -122.2514,
    "set": "berkeley",
    "credit": "Wikimedia Commons · roger4336 · CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Berkeley_-_University_of_California_Football.jpg",
-   "caption": "Memorial Stadium's west stands on game day",
+   "caption": "Memorial Stadium's east stands on game day, from the west side",
    "level": "medium"
   },
   {
@@ -317,7 +412,7 @@
    "set": "berkeley",
    "credit": "Wikimedia Commons · Sesamehoneytart · CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Flora_Lamson_Hewlett_Library_2.jpg",
-   "caption": "Le Conte Avenue, facing the GTU library",
+   "caption": "Ridge Road, facing the GTU library",
    "level": "hard"
   },
   {
@@ -519,17 +614,6 @@
    "level": "easy"
   },
   {
-   "id": "w18722478",
-   "url": "data/campus/18722478.jpg",
-   "lat": 37.872017,
-   "lng": -122.25955,
-   "set": "berkeley",
-   "credit": "Wikimedia Commons · Mia5793 · CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:UC_Berkeley_Campus_near_Giannini_bridge.jpg",
-   "caption": "Footbridge over Strawberry Creek, west of Doe",
-   "level": "hard"
-  },
-  {
    "id": "w189739251",
    "url": "data/campus/189739251.jpg",
    "lat": 37.866433,
@@ -570,7 +654,7 @@
    "set": "berkeley",
    "credit": "Wikimedia Commons · Joe Parks from Berkeley, CA · CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:North_Reading_Room_-_Flickr_-_Joe_Parks.jpg",
-   "caption": "Inside Doe Library, down a long aisle of the stacks",
+   "caption": "Inside Doe Library, the North Reading Room",
    "level": "hard"
   },
   {
@@ -615,17 +699,6 @@
    "credit": "Wikimedia Commons · Joe Parks from Berkeley, CA · CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Occupy_Cal,_Day_2_-_Flickr_-_Joe_Parks.jpg",
    "caption": "In front of Sproul Hall's steps (Occupy Cal, 2011)",
-   "level": "medium"
-  },
-  {
-   "id": "w28151481",
-   "url": "data/campus/28151481.jpg",
-   "lat": 37.871457,
-   "lng": -122.262009,
-   "set": "berkeley",
-   "credit": "Wikimedia Commons · Elisa.rolle · CC BY-SA 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Campus_Historic_District_780.jpg",
-   "caption": "The lawn facing Valley Life Sciences' white front",
    "level": "medium"
   },
   {
@@ -702,7 +775,7 @@
    "set": "berkeley",
    "credit": "Wikimedia Commons · Roman SUZUKI · CC BY 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Telegraph_Ave._Moe%27s_Books_Van_-_panoramio.jpg",
-   "caption": "Telegraph Avenue near Durant, by Moe's Books' van",
+   "caption": "Telegraph Avenue at Channing, by Moe's Books' van",
    "level": "hard"
   },
   {
@@ -752,24 +825,13 @@
   {
    "id": "w54267342",
    "url": "data/campus/54267342.jpg",
-   "lat": 37.872228,
-   "lng": -122.25815,
+   "lat": 37.8715,
+   "lng": -122.2585,
    "set": "berkeley",
    "credit": "Wikimedia Commons · Raman Patel · CC BY 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Sather_Tower_at_Uni_of_California,_Berkeley_-_panoramio.jpg",
-   "caption": "Just north-west of the Campanile, looking up at it",
+   "caption": "South-west of the Campanile, looking up at it",
    "level": "easy"
-  },
-  {
-   "id": "w54267397",
-   "url": "data/campus/54267397.jpg",
-   "lat": 37.872156,
-   "lng": -122.26153,
-   "set": "berkeley",
-   "credit": "Wikimedia Commons · Raman Patel · CC BY 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Uni_of_California_Berkeley,_Oakland_-_panoramio.jpg",
-   "caption": "The road east of West Circle, toward California Hall",
-   "level": "hard"
   },
   {
    "id": "w54679905",
@@ -873,8 +935,8 @@
   {
    "id": "w56473861",
    "url": "data/campus/56473861.jpg",
-   "lat": 37.86823,
-   "lng": -122.256572,
+   "lat": 37.8683,
+   "lng": -122.2538,
    "set": "berkeley",
    "credit": "Wikimedia Commons · Patrick Nouhailler's… · CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Berkeley_-_panoramio_(8).jpg",
@@ -1038,8 +1100,8 @@
   {
    "id": "w62752951",
    "url": "data/campus/62752951.jpg",
-   "lat": 37.868972,
-   "lng": -122.258987,
+   "lat": 37.8696,
+   "lng": -122.2595,
    "set": "berkeley",
    "credit": "Wikimedia Commons · Pax Ahimsa Gethen · CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Berkeley_Free_Speech_Week_protest_20170924-8561.jpg",
@@ -1219,7 +1281,7 @@
    "set": "berkeley",
    "credit": "Wikimedia Commons · Sanfranman59 · CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Cloyne_Court_Hotel_(Berkeley,_CA).JPG",
-   "caption": "Ridge Road at Euclid, facing Cloyne Court",
+   "caption": "Ridge Road at Le Roy, facing Cloyne Court",
    "level": "hard"
   },
   {
